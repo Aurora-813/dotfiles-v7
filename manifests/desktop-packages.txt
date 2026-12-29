@@ -1,0 +1,11 @@
+# Optional packages commonly used by this configuration; review before installing.
+mango
+dux-shell
+cava
+ghostty
+matugen
+gtk3
+gtk4
+qt5ct
+qt6ct
+kvantum

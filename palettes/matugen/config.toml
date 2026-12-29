@@ -1,0 +1,19 @@
+[config]
+
+[templates.cava]
+input_path = "/home/aurora/.config/matugen/templates/cava.ini"
+output_path = "/home/aurora/.config/cava/themes/dms"
+post_hook = "pkill -USR2 -x cava"
+
+[templates.pywalfox]
+input_path = "/home/aurora/.config/matugen/templates/pywalfox.json"
+output_path = "/home/aurora/.cache/wal/colors.json"
+post_hook = "/home/aurora/.local/bin/pywalfox update"
+
+[templates.btop]
+input_path = "/home/aurora/.config/matugen/templates/btop.theme"
+output_path = "/home/aurora/.config/btop/themes/dms.theme"
+
+[templates.ghostty]
+input_path = "/home/aurora/.config/matugen/templates/ghostty.conf"
+output_path = "/home/aurora/.config/ghostty/dms-colors"
