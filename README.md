@@ -1,6 +1,8 @@
 # Dux Modular Shell — Dotfiles v7
 
-Portable MangoWM-first desktop appearance/configuration for Arch Linux with Dux Modular Shell (DMS).
+Portable MangoWM-first desktop appearance/configuration made on arch linux with Dux Modular Shell (DMS).
+
+should be compatible on any distro if dux modular shell is being used, if you want proper terminal config out of the box, pick ghostty when installing dux modular shell. 
 
 ## Install
 
@@ -11,30 +13,9 @@ bash install.sh --dry-run
 bash install.sh
 ```
 
-The installer backs up existing destination files under
-`~/.local/state/dotfiles-v7/backups/` before replacing them.
+The installer backs up existing destination files undaer
+`~/.local/state/dotfiles-v7/backups/` before replacing the config
 
-## Scope
+ill keep this locally stored on my pc with on my arch installation, if ur using my dots reach out on discord.
 
-- MangoWM configuration and DMS-generated Mango styling
-- DMS themes and profiles
-- GTK 3 / GTK 4 styling
-- Qt5ct / Qt6ct / Kvantum / KDE global appearance files when present
-- Cava configuration, shaders and themes
-- Ghostty configuration and themes
-- Vesktop custom CSS only
-- Matugen configuration and templates
-
-Monitor/output layouts and ICC profiles are intentionally excluded because they
-are hardware/display-specific. Ratfetch is not bundled: it already works from its
-default installation. DMS internal settings, plugin state, account/session data,
-cookies, caches, and credentials are not copied.
-
-## Notes
-
-- `manifests/desktop-packages.txt` is a reference list only; no packages are
-  installed automatically.
-- Review the repository before publishing. In particular, inspect custom CSS,
-  Qt settings, and DMS profiles for machine-specific paths.
-- `uninstall.sh` restores the most recent backup snapshot. It does not remove
-  files that were absent before installation.
+:3 im not a programmer this is just stuff ive bundled together sooo i cant fix stuff, i probably wont update this if my gentoo install goes well
